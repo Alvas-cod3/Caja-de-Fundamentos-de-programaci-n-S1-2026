@@ -33,3 +33,6 @@ git config --global user.email "micorreope"
 CONECTAR MI REPO LOCAL CON MI REPO EN LA NUBE
 git remote add origin
 git config user.name 
+
+COMO CAMBIARSE Y CREAR UNA RAMA NUEVA
+git checkout -b main
